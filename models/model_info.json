@@ -1,0 +1,29 @@
+{
+  "model_version": "1.0",
+  "model_type": "XGBoost",
+  "training_date": "2026-10-22",
+  "dataset": "cardio_train.csv (Kaggle - Svetlana Ulianova)",
+  "n_samples_train": 48073,
+  "features": [
+    "age_years",
+    "gender",
+    "height",
+    "weight",
+    "bmi",
+    "ap_hi",
+    "ap_lo",
+    "pulse_pressure",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "test_metrics": {
+    "accuracy": 0.7328674043874975,
+    "precision": 0.750373692077728,
+    "recall": 0.6894251520502256,
+    "f1_score": 0.7186094069529653,
+    "roc_auc": 0.8002769329757743
+  }
+}
