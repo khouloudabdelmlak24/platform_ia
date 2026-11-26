@@ -1,6 +1,5 @@
 from typing import List, Optional
-from pydantic import BaseModel, Field
-
+from pydantic import BaseModel, ConfigDict, Field
 
 class PredictRequest(BaseModel):
     age_years: float = Field(..., description="Âge du patient en années")
@@ -23,6 +22,7 @@ class RiskFactor(BaseModel):
 
 
 class PredictResponse(BaseModel):
+    model_config = ConfigDict(protected_namespaces=())
     risk_score: float
     risk_level: str
     model_version: str
@@ -30,6 +30,7 @@ class PredictResponse(BaseModel):
 
 
 class ModelInfo(BaseModel):
+    model_config = ConfigDict(protected_namespaces=())
     model_version: str
     model_type: str
     training_date: str
